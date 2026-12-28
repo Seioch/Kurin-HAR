@@ -1,115 +1,25 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <Defs>
-<!-- This is a redefinition of the Human class from Basepawn. In earliest Kurin mods, Kurin derived from Human, which causes a lot of issues with newest HAR and other mods.
-	This is not an elegant solution, but the best one we can have to preserve legacy save-games. Otherwise, changing inheritance to come from BasePawn is likely to kill prior save compatability. 
- -->
-	<ThingDef Name="HumanK" ParentName="BasePawn">
-    <defName>Human</defName>
-    <label>human</label>
-    <description>A baseline human, mostly unmodified by gene engineering and mostly unchanged by evolutionary pressures on non-Earth planets.</description>
-    <statBases>
-      <MarketValue>1750</MarketValue>
-      <MoveSpeed>4.6</MoveSpeed>
-      <ComfyTemperatureMin>16</ComfyTemperatureMin>
-      <ComfyTemperatureMax>26</ComfyTemperatureMax>
-      <LeatherAmount>75</LeatherAmount>
-      <RoyalFavorValue>3</RoyalFavorValue>
-      <Wildness>0.75</Wildness> <!-- Hidden except for wild people -->
-    </statBases>
-    <tools>
-      <li>
-        <label>left fist</label>
-        <labelNoLocation>fist</labelNoLocation>
-        <capacities>
-          <li>Blunt</li>
-        </capacities>
-        <power>8.2</power>
-        <cooldownTime>2</cooldownTime>
-        <linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
-        <surpriseAttack>
-          <extraMeleeDamages>
-            <li>
-              <def>Stun</def>
-              <amount>14</amount>
-            </li>
-          </extraMeleeDamages>
-        </surpriseAttack>
-      </li>
-      <li>
-        <label>right fist</label>
-        <labelNoLocation>fist</labelNoLocation>
-        <capacities>
-          <li>Blunt</li>
-        </capacities>
-        <power>8.2</power>
-        <cooldownTime>2</cooldownTime>
-        <linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
-        <surpriseAttack>
-          <extraMeleeDamages>
-            <li>
-              <def>Stun</def>
-              <amount>14</amount>
-            </li>
-          </extraMeleeDamages>
-        </surpriseAttack>
-      </li>
-      <li>
-        <label>teeth</label>
-        <capacities>
-          <li>Bite</li>
-        </capacities>
-        <power>8.2</power>
-        <cooldownTime>2</cooldownTime>
-        <linkedBodyPartsGroup>Teeth</linkedBodyPartsGroup>
-        <chanceFactor>0.07</chanceFactor>
-        <soundMeleeHit>Pawn_Melee_HumanBite_Hit</soundMeleeHit>
-        <soundMeleeMiss>Pawn_Melee_HumanBite_Miss</soundMeleeMiss>
-      </li>
-      <li>
-        <label>head</label>
-        <capacities>
-          <li>Blunt</li>
-        </capacities>
-        <power>5</power>
-        <cooldownTime>2</cooldownTime>
-        <linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
-        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
-        <chanceFactor>0.2</chanceFactor>
-      </li>
-    </tools>
-    <race>
-      <thinkTreeMain>Humanlike</thinkTreeMain>
-      <thinkTreeConstant>HumanlikeConstant</thinkTreeConstant>
-      <intelligence>Humanlike</intelligence>
-      <makesFootprints>true</makesFootprints>
-      <lifeExpectancy>80</lifeExpectancy>
-      <bloodDef>Filth_Blood</bloodDef>
-      <bloodSmearDef>Filth_BloodSmear</bloodSmearDef>
-      <leatherDef>Leather_Human</leatherDef>
-      <nameCategory>HumanStandard</nameCategory>
-      <body>Human</body>
-      <renderTree>Humanlike</renderTree>
-      <baseBodySize>1</baseBodySize>
-      <baseHealthScale>1</baseHealthScale>
-      <foodType>OmnivoreHuman</foodType>
-      <gestationPeriodDays>18</gestationPeriodDays>
-      <meatMarketValue>0.8</meatMarketValue>
-      <manhunterOnDamageChance>0.50</manhunterOnDamageChance>
-      <manhunterOnTameFailChance>0.10</manhunterOnTameFailChance>
-      <soundCallIntervalRange>2000~5000</soundCallIntervalRange>
-      <canBecomeShambler>true</canBecomeShambler>
-      <knowledgeCategory MayRequire="Ludeon.RimWorld.Anomaly">Basic</knowledgeCategory>
-      <anomalyKnowledge>1</anomalyKnowledge>
-      <hasUnnaturalCorpse>true</hasUnnaturalCorpse>
-      <litterSizeCurve>
+	<AlienRace.ThingDef_AlienRace ParentName="BasePawn">
+		<defName>Kurin_Race</defName>
+		<label>Kurin</label>
+		<description>An all-female race of humans spliced with fox genes. Originally, they were Glitterworld designermates from the planet Aolara, but an internal war forced them to leave their homeworld. Now they are spread among the rim.</description>
+		<!--=============================================================================================================================-->
+		<race>
+			<body>Kurin_Body</body>
+			<baseBodySize>0.9</baseBodySize>
+			<baseHealthScale>0.9</baseHealthScale>
+			<lifeExpectancy>120</lifeExpectancy>
+			<baseHungerRate>0.8</baseHungerRate>
+			<nameGenerator>NamerPerson_Kurin</nameGenerator>
+		<thinkTreeMain>Humanlike</thinkTreeMain><thinkTreeConstant>HumanlikeConstant</thinkTreeConstant><intelligence>Humanlike</intelligence><makesFootprints>true</makesFootprints><bloodDef>Filth_Blood</bloodDef><bloodSmearDef>Filth_BloodSmear</bloodSmearDef><leatherDef>Leather_Human</leatherDef><renderTree>Humanlike</renderTree><foodType>OmnivoreHuman</foodType><gestationPeriodDays>18</gestationPeriodDays><meatMarketValue>0.8</meatMarketValue><manhunterOnDamageChance>0.50</manhunterOnDamageChance><manhunterOnTameFailChance>0.10</manhunterOnTameFailChance><soundCallIntervalRange>2000~5000</soundCallIntervalRange><canBecomeShambler>true</canBecomeShambler><knowledgeCategory MayRequire="Ludeon.RimWorld.Anomaly">Basic</knowledgeCategory><anomalyKnowledge>1</anomalyKnowledge><hasUnnaturalCorpse>true</hasUnnaturalCorpse><litterSizeCurve>
         <points>
           <li>(0.5, 0)</li>
           <li>(1, 1)</li>
           <li>(1.01, 0.02)</li>
           <li>(3.5, 0)</li>
         </points>
-      </litterSizeCurve>
-      <lifeStageAges>
+      </litterSizeCurve><lifeStageAges>
         <li>
           <def>HumanlikeBaby</def>
           <minAge>0</minAge>
@@ -118,20 +28,36 @@
           <def>HumanlikeChild</def>
           <minAge>3</minAge>
         </li>
-        <li MayRequire="Ludeon.RimWorld.Biotech">
+        <li Class="AlienRace.LifeStageAgeAlien" MayRequire="Ludeon.RimWorld.Biotech">
           <def>HumanlikePreTeenager</def>
           <minAge>9</minAge>
+          <headFemaleOffsetDirectional>
+            <east>
+              <offset>(0.018,0.03)</offset>
+            </east>
+
+            <west>
+              <offset>(-0.018,0.03)</offset>
+            </west>
+          </headFemaleOffsetDirectional>
         </li>
-        <li>
+        <li Class="AlienRace.LifeStageAgeAlien">
           <def>HumanlikeTeenager</def>
           <minAge>13</minAge>
+          <headFemaleOffsetDirectional>
+            <east>
+              <offset>(-0.03,0.06)</offset>
+            </east>
+            <west>
+              <offset>(0.03,0.06)</offset>
+            </west>
+          </headFemaleOffsetDirectional>
         </li>
         <li>
           <def>HumanlikeAdult</def>
           <minAge>18</minAge>
         </li>
-      </lifeStageAges>
-      <lifeStageWorkSettings MayRequire="Ludeon.RimWorld.Biotech">
+      </lifeStageAges><lifeStageWorkSettings MayRequire="Ludeon.RimWorld.Biotech">
         <Firefighter>7</Firefighter>
         <Patient>0</Patient>
         <Doctor>10</Doctor>
@@ -154,13 +80,10 @@
         <Cleaning>3</Cleaning>
         <Research>13</Research>
         <DarkStudy MayRequire="Ludeon.RimWorld.Anomaly">13</DarkStudy>
-      </lifeStageWorkSettings>
-      <soundMeleeDodge>Pawn_MeleeDodge</soundMeleeDodge>
-      <specialShadowData>
+      </lifeStageWorkSettings><soundMeleeDodge>Pawn_MeleeDodge</soundMeleeDodge><specialShadowData>
         <volume>(0.3, 0.8, 0.4)</volume>
         <offset>(0,0,-0.3)</offset>
-      </specialShadowData>
-      <ageGenerationCurve>
+      </specialShadowData><ageGenerationCurve>
         <points>
           <li MayRequire="Ludeon.RimWorld.Biotech">(0,0)</li>
           <li MayRequire="Ludeon.RimWorld.Biotech">(0.001,43)</li>
@@ -180,67 +103,9 @@
           <li>(90,3)</li>
           <li>(100,0)</li>
         </points>
-      </ageGenerationCurve>
-      <hediffGiverSets>
+      </ageGenerationCurve><hediffGiverSets>
         <li>OrganicStandard</li>
-        <li>Human</li>
-      </hediffGiverSets>
-    </race>
-    <recipes>
-      <li>ExciseCarcinoma</li>
-      <li>AdministerMechSerumHealer</li>
-      <li>RemoveBodyPart</li>
-      <li>Euthanize</li>
-      <li>Anesthetize</li>
-      <li>CureScaria</li>
-      <li MayRequire="Ludeon.RimWorld.Biotech">Vasectomy</li>
-      <li MayRequire="Ludeon.RimWorld.Biotech">ReverseVasectomy</li>
-      <li MayRequire="Ludeon.RimWorld.Biotech">TubalLigation</li>
-      <li MayRequire="Ludeon.RimWorld.Biotech">ExtractOvum</li>
-      <li MayRequire="Ludeon.RimWorld.Royalty">CureBloodRot</li>
-      <li MayRequire="Ludeon.RimWorld.Royalty">CureAbasia</li>
-      <li MayRequire="Ludeon.RimWorld.Biotech">ExtractHemogenPack</li>
-      <li MayRequire="Ludeon.RimWorld.Biotech">BloodTransfusion</li>
-      <li MayRequire="Ludeon.RimWorld.Biotech">ImplantXenogerm</li>
-      <li MayRequire="Ludeon.RimWorld.Biotech">ImplantIUD</li>
-      <li MayRequire="Ludeon.RimWorld.Biotech">RemoveIUD</li>
-      <li MayRequire="Ludeon.RimWorld.Biotech">TerminatePregnancy</li>
-      <li MayRequire="Ludeon.RimWorld.Anomaly">SurgicalInspection</li>
-      <li MayRequire="Ludeon.RimWorld.Anomaly">BlissLobotomy</li>
-      <li MayRequire="Ludeon.RimWorld.Anomaly">GhoulInfusion</li>
-      <li MayRequire="Ludeon.RimWorld.Odyssey">RemovePorcupineQuill</li>
-    </recipes>
-    <ingredient>
-      <mergeCompatibilityTags>
-        <li>HumanMeat</li>
-      </mergeCompatibilityTags>
-    </ingredient>
-    <comps>
-      <li MayRequire="Ludeon.RimWorld.Anomaly" Class="CompProperties_HoldingPlatformTarget">
-        <baseEscapeIntervalMtbDays>120</baseEscapeIntervalMtbDays>
-        <getsColdContainmentBonus>true</getsColdContainmentBonus>
-      </li>
-      <li MayRequire="Ludeon.RimWorld.Anomaly" Class="CompProperties_Studiable">
-        <frequencyTicks>120000</frequencyTicks>
-        <minMonolithLevelForStudy>1</minMonolithLevelForStudy>
-        <requiresImprisonment>true</requiresImprisonment>
-      </li>
-    </comps>
-  </ThingDef>
-
-	<AlienRace.ThingDef_AlienRace ParentName="HumanK">
-		<defName>Kurin_Race</defName>
-		<label>Kurin</label>
-		<description>An all-female race of humans spliced with fox genes. Originally, they were Glitterworld designermates from the planet Aolara, but an internal war forced them to leave their homeworld. Now they are spread among the rim.</description>
-		<!--=============================================================================================================================-->
-		<race>
-			<body>Kurin_Body</body>
-			<baseBodySize>0.9</baseBodySize>
-			<baseHealthScale>0.9</baseHealthScale>
-			<lifeExpectancy>120</lifeExpectancy>
-			<baseHungerRate>0.8</baseHungerRate>
-			<nameGenerator>NamerPerson_Kurin</nameGenerator>
-		</race>
+        </hediffGiverSets></race>
 		<statBases>
 			<Flammability>0.8</Flammability>
 			<MoveSpeed>4.8</MoveSpeed>
@@ -270,7 +135,7 @@
 			<RestRateMultiplier>1.0</RestRateMultiplier>
 			<PlantWorkSpeed>0.8</PlantWorkSpeed>
 			<FilthRate>0.5</FilthRate>
-		</statBases>
+		<MarketValue>1750</MarketValue><RoyalFavorValue>3</RoyalFavorValue><Wildness>0.75</Wildness></statBases>
 		<!--=============================================================================================================================-->
 		<alienRace>
 			<generalSettings>
@@ -333,8 +198,12 @@
 						<li MayRequire="Ludeon.RimWorld.Biotech">Baby</li>
 					</bodyTypes>
 					<headTypes Inherit="false">
-						<li>Kurin_Head</li>
-						<li MayRequire="Ludeon.RimWorld.Anomaly">Ghoul_Normal</li>
+    					<li>Kurin_Head</li>
+    					<!-- <li>Kurin_Head_pointy</li> -->
+    					<!--<li MayRequire="Ludeon.RimWorld.Anomaly">Ghoul_Normal</li>
+    					<li MayRequire="Ludeon.RimWorld.Anomaly">Ghoul_Heavy</li>
+    					<li MayRequire="Ludeon.RimWorld.Anomaly">Ghoul_Narrow</li>
+    					<li MayRequire="Ludeon.RimWorld.Biotech,Ludeon.RimWorld.Anomaly">Ghoul_Wide</li>-->
 					</headTypes>
 					<headOffset>(0 ,-0.07)</headOffset>
 					<headOffsetDirectional>
@@ -346,14 +215,30 @@
     					</west>  
 					</headOffsetDirectional>
 					<headFemaleOffsetDirectional>
-    					<east>
-        					<offset>(-0.033,0.042)</offset>
-    					</east>
-    					<west>
-        					<offset>(0.033,0.042)</offset>
-    					</west>
+						<east>
+						<!-- 默认偏移 -->
+						<offset>(0,0)</offset>
+						<!-- 身体类型覆盖 -->
+						<bodyTypes>
+							<Female>(-0.033,0.042)</Female>
+							<Child MayRequire="Ludeon.RimWorld.Biotech">(0.0,0.0)</Child>
+							<Baby MayRequire="Ludeon.RimWorld.Biotech">(0.08,0)</Baby>
+						</bodyTypes>
+						</east>
+
+						<west>
+						<!-- 默认偏移 -->
+						<offset>(0,0)</offset>
+						<!-- 身体类型覆盖 -->
+							<bodyTypes>
+								<Female>(0.033,0.042)</Female>
+								<Child MayRequire="Ludeon.RimWorld.Biotech">(0.0,0.0)</Child>
+								<Baby MayRequire="Ludeon.RimWorld.Biotech">(-0.08,0.0)</Baby>
+							</bodyTypes>
+						</west>
 					</headFemaleOffsetDirectional>
 					<atlasScale>4</atlasScale>
+					
 					<bodyAddons>
 						<!-- Tail 1-->
 						<li>
@@ -524,10 +409,10 @@
 							</conditions>
 							<extendedGraphics>
 								<Age For="HumanlikeAdult">Kurin/Ear/Left2/DRNTFEarLA</Age>
-								<Age For="HumanlikeTeenager">Kurin/EarChild/Left/DRNTFEarLA</Age>
-								<Age MayRequire="ludeon.rimworld.biotech" For="HumanlikePreTeenager">Kurin/EarChild/Left/DRNTFEarLA</Age>
-								<Age For="HumanlikeChild">Kurin/EarChild/Left/DRNTFEarLA</Age>
-								<Age For="HumanlikeBaby">Kurin/EarChild/Left/DRNTFEarLA</Age>
+								<Age For="HumanlikeTeenager">Kurin/Ear/Left2/DRNTFEarLA</Age>
+								<Age MayRequire="ludeon.rimworld.biotech" For="HumanlikePreTeenager">Kurin/EarChild/Left2/DRNTFEarLA</Age>
+								<Age For="HumanlikeChild">Kurin/EarChild/Left2/DRNTFEarLA</Age>
+								<Age For="HumanlikeBaby">Kurin/EarChild/Left2/DRNTFEarLA</Age>
 								<Hediff MayRequire="ludeon.rimworld.biotech" For="Kurin_MechanitorEarHediff">Kurin/Ear/Mechanitor/MechanitorEar_Left</Hediff>
 							</extendedGraphics>
 							<alignWithHead>true</alignWithHead>
@@ -541,15 +426,15 @@
 									<layerOffset>-0.2675</layerOffset>
 									<bodyTypes>
 										<Female>(0.15,-0.21)</Female>
-										<Baby MayRequire="ludeon.rimworld.biotech">(0,-0.09)</Baby>
-										<Child MayRequire="ludeon.rimworld.biotech">(0.03,-0.17)</Child>
+										<Baby MayRequire="ludeon.rimworld.biotech">(0.035,-0.11)</Baby>
+										<Child MayRequire="ludeon.rimworld.biotech">(0.11,-0.17)</Child>
 									</bodyTypes>
 								</west>
 								<south>
 									<layerOffset>-0.2675</layerOffset>
 									<bodyTypes>
 										<Female>(0,-0.21)</Female>
-										<Baby MayRequire="ludeon.rimworld.biotech">(-0.01,-0.086)</Baby>
+										<Baby MayRequire="ludeon.rimworld.biotech">(-0.01,-0.1)</Baby>
 										<Child MayRequire="ludeon.rimworld.biotech">(-0.01,-0.14)</Child>
 									</bodyTypes>
 								</south>
@@ -588,18 +473,18 @@
 							<scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
 							<extendedGraphics>
 								<Age For="HumanlikeAdult">Kurin/Ear/Right2/DRNTFEarRA</Age>
-								<Age For="HumanlikeTeenager">Kurin/EarChild/Right/DRNTFEarRA</Age>
-								<Age MayRequire="ludeon.rimworld.biotech"  For="HumanlikePreTeenager">Kurin/EarChild/Right/DRNTFEarRA</Age>
-								<Age For="HumanlikeChild">Kurin/EarChild/Right/DRNTFEarRA</Age>
-								<Age For="HumanlikeBaby">Kurin/EarChild/Right/DRNTFEarRA</Age>
-								<Hediff MayRequire="ludeon.rimworld.biotech"  For="Kurin_MechanitorEarHediff">Kurin/Ear/Mechanitor/MechanitorEar_Right</Hediff>
+								<Age For="HumanlikeTeenager">Kurin/Ear/Right2/DRNTFEarRA</Age>
+								<Age MayRequire="ludeon.rimworld.biotech" For="HumanlikePreTeenager">Kurin/EarChild/Right2/DRNTFEarRA</Age>
+								<Age For="HumanlikeChild">Kurin/EarChild/Right2/DRNTFEarRA</Age>
+								<Age For="HumanlikeBaby">Kurin/EarChild/Right2/DRNTFEarRA</Age>
+								<Hediff MayRequire="ludeon.rimworld.biotech" For="Kurin_MechanitorEarHediff">Kurin/Ear/Mechanitor/MechanitorEar_Right</Hediff>
 							</extendedGraphics>
 							<offsets>
 								<west>
 									<layerOffset>-1</layerOffset>
 									<bodyTypes>
 										<Female>(0.15,-0.21)</Female>
-										<Baby MayRequire="ludeon.rimworld.biotech">(0.0, -0.09)</Baby>
+										<Baby MayRequire="ludeon.rimworld.biotech">(0.04, -0.11)</Baby>
 										<Child MayRequire="ludeon.rimworld.biotech">(0.03, -0.17)</Child>
 									</bodyTypes>
 								</west>
@@ -607,7 +492,7 @@
 									<layerOffset>-0.2675</layerOffset>
 									<bodyTypes>
 										<Female>(0,-0.21)</Female>
-										<Baby MayRequire="ludeon.rimworld.biotech">(0.01, -0.086)</Baby>
+										<Baby MayRequire="ludeon.rimworld.biotech">(0.01, -0.1)</Baby>
 										<Child MayRequire="ludeon.rimworld.biotech">(0.01, -0.14)</Child>
 									</bodyTypes>
 								</south>
@@ -623,8 +508,8 @@
 									<layerOffset>-0.2675</layerOffset>
 									<bodyTypes>
 										<Female>(0.15,-0.21)</Female>
-										<Baby MayRequire="ludeon.rimworld.biotech">(0, -0.09)</Baby>
-										<Child MayRequire="ludeon.rimworld.biotech">(0.02, -0.19)</Child>
+										<Baby MayRequire="ludeon.rimworld.biotech">(0.03, -0.1)</Baby>
+										<Child MayRequire="ludeon.rimworld.biotech">(0.06, -0.19)</Child>
 									</bodyTypes>
 								</east>
 							</offsets>
@@ -1200,46 +1085,78 @@
 			<graphicPaths>
 				<head>
 					<path>Kurin/Head/C/Kurin_Head</path>
-					<!-- <headtypeGraphics>
-						<Kurin_Head>Kurin/Head/C/Kurin_Head</Kurin_Head>
-						<Kurin_Head_pointy>Kurin/Head/C/Kurin_Head_pointy</Kurin_Head_pointy>
-					</headtypeGraphics> -->
-					<extendedGraphics>
-						<!-- <Age For="HumanlikeAdult">Kurin/Head/C/Kurin_Head</Age>
-						<Age For="HumanlikeTeenager">Kurin/Head/C/Kurin_Head</Age>
-						<Age For="HumanlikeChild">Kurin/Head/C/Kurin_Head</Age>
-						<Age For="HumanlikeBaby">Kurin/Head/C/Kurin_Head</Age> -->
-						<Hediff MayRequire="Ludeon.RimWorld.Anomaly" For="Ghoul">
-							Kurin/Head/Ghoul/GhoulHead
-						</Hediff>
-					</extendedGraphics>
+
+					<headtypeGraphics>
+    					<Kurin_Head>Kurin/Head/C/Kurin_Head</Kurin_Head>
+    					<!-- <Kurin_Head_pointy>Kurin/Head/C/Kurin_Head_Pointy</Kurin_Head_pointy> -->
+    					<Ghoul_Normal MayRequire="Ludeon.RimWorld.Anomaly">Kurin/Head/Ghoul/GhoulHead</Ghoul_Normal>
+    					<Ghoul_Heavy MayRequire="Ludeon.RimWorld.Anomaly">Kurin/Head/Ghoul/GhoulHead</Ghoul_Heavy>
+    					<Ghoul_Narrow MayRequire="Ludeon.RimWorld.Anomaly">Kurin/Head/Ghoul/GhoulHead</Ghoul_Narrow>
+    					<Ghoul_Wide MayRequire="Ludeon.RimWorld.Biotech,Ludeon.RimWorld.Anomaly">Kurin/Head/Ghoul/GhoulHead</Ghoul_Wide>
+					</headtypeGraphics>
+
 				</head>
 				<body>
-					<path>Kurin/Body/B/Adult</path>
-					<extendedGraphics>
-						<Age For="HumanlikeAdult">Kurin/Body/B/Adult</Age>
-						<Age For="HumanlikeTeenager">Kurin/Body/B/Adult</Age>
-						<Age For="HumanlikeChild">Kurin/Body/B/Child</Age>
-						<Age For="HumanlikeBaby">Kurin/Body/B/Baby</Age>
-						<Hediff MayRequire="Ludeon.RimWorld.Anomaly" For="Ghoul">
-							Kurin/Body/Ghoul/GhoulBody
-							<!-- <extendedGraphics>
-								<Age For="HumanlikeChild">Kurin/Body/Ghoul/Child</Age>
-								<Age For="HumanlikeBaby">Kurin/Body/Ghoul/Baby</Age>
-							</extendedGraphics> -->
-            			</Hediff>
-					</extendedGraphics>
-				</body>
+    				<path>Kurin/Body/B/Adult</path>
+    					<extendedGraphics>
+
+        <!-- 成年 -->
+        <Age For="HumanlikeAdult">
+            <path>Kurin/Body/B/Adult</path>
+            <extendedGraphics>
+                <Hediff MayRequire="Ludeon.RimWorld.Anomaly"
+                        For="Ghoul">
+                    Kurin/Body/Ghoul/GhoulBody
+                </Hediff>
+            </extendedGraphics>
+        </Age>
+
+        <!-- 青少年沿用成年身体 -->
+        <Age For="HumanlikeTeenager">
+            <path>Kurin/Body/B/Adult</path>
+            <extendedGraphics>
+                <Hediff MayRequire="Ludeon.RimWorld.Anomaly"
+                        For="Ghoul">
+                    Kurin/Body/Ghoul/GhoulBody
+                </Hediff>
+            </extendedGraphics>
+        </Age>
+
+        <!-- 儿童 -->
+        <Age For="HumanlikeChild">
+            <path>Kurin/Body/B/Child</path>
+            <extendedGraphics>
+                <Hediff MayRequire="Ludeon.RimWorld.Anomaly"
+                        For="Ghoul">
+                    Kurin/Body/Ghoul/Child
+                </Hediff>
+            </extendedGraphics>
+        </Age>
+
+        <!-- 婴儿 -->
+        <Age For="HumanlikeBaby">
+            <path>Kurin/Body/B/Baby</path>
+            <extendedGraphics>
+                <Hediff MayRequire="Ludeon.RimWorld.Anomaly"
+                        For="Ghoul">
+                    Kurin/Body/Ghoul/Baby
+                </Hediff>
+            </extendedGraphics>
+        </Age>
+
+    		</extendedGraphics>
+		</body>
 			</graphicPaths>
 			<styleSettings>
 				<li>
 					<key>HairDef</key>
 					<value>
 						<hasStyle>true</hasStyle>
+						<styleTagsOverride>
+							<li>Kurin</li>
+						</styleTagsOverride>
 					</value>
-					<styleTagsOverride>
-						<li>Kurin</li>
-					</styleTagsOverride>
+					
 				</li>
 				<li>
 					<key>TattooDef</key>
@@ -1450,18 +1367,59 @@
 				<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
 				<chanceFactor>0.1</chanceFactor>
 			</li>
-		</tools>
+		<li>
+        <label>left fist</label>
+        <labelNoLocation>fist</labelNoLocation>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8.2</power>
+        <cooldownTime>2</cooldownTime>
+        <linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+        <surpriseAttack>
+          <extraMeleeDamages>
+            <li>
+              <def>Stun</def>
+              <amount>14</amount>
+            </li>
+          </extraMeleeDamages>
+        </surpriseAttack>
+      </li><li>
+        <label>right fist</label>
+        <labelNoLocation>fist</labelNoLocation>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8.2</power>
+        <cooldownTime>2</cooldownTime>
+        <linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+        <surpriseAttack>
+          <extraMeleeDamages>
+            <li>
+              <def>Stun</def>
+              <amount>14</amount>
+            </li>
+          </extraMeleeDamages>
+        </surpriseAttack>
+      </li></tools>
 		<recipes>
 			<li>Kurin_InstallFakeTail</li>
 			<li>Kurin_InstallBionicEar</li>
 			<li>Kurin_InstallBionicTail</li>
 			<li MayRequire="Ludeon.RimWorld.Biotech">Kurin_InstallMechanitorEar</li>
 			<!-- <li>InstallTailBlade</li> -->
-		</recipes>
+		<li>ExciseCarcinoma</li><li>AdministerMechSerumHealer</li><li>RemoveBodyPart</li><li>Euthanize</li><li>Anesthetize</li><li>CureScaria</li><li MayRequire="Ludeon.RimWorld.Biotech">Vasectomy</li><li MayRequire="Ludeon.RimWorld.Biotech">ReverseVasectomy</li><li MayRequire="Ludeon.RimWorld.Biotech">TubalLigation</li><li MayRequire="Ludeon.RimWorld.Biotech">ExtractOvum</li><li MayRequire="Ludeon.RimWorld.Royalty">CureBloodRot</li><li MayRequire="Ludeon.RimWorld.Royalty">CureAbasia</li><li MayRequire="Ludeon.RimWorld.Biotech">ExtractHemogenPack</li><li MayRequire="Ludeon.RimWorld.Biotech">BloodTransfusion</li><li MayRequire="Ludeon.RimWorld.Biotech">ImplantXenogerm</li><li MayRequire="Ludeon.RimWorld.Biotech">ImplantIUD</li><li MayRequire="Ludeon.RimWorld.Biotech">RemoveIUD</li><li MayRequire="Ludeon.RimWorld.Biotech">TerminatePregnancy</li><li MayRequire="Ludeon.RimWorld.Anomaly">SurgicalInspection</li><li MayRequire="Ludeon.RimWorld.Anomaly">BlissLobotomy</li><li MayRequire="Ludeon.RimWorld.Anomaly">GhoulInfusion</li><li MayRequire="Ludeon.RimWorld.Odyssey">RemovePorcupineQuill</li></recipes>
 		<comps>
 			<li>
 				<compClass>Kurin.CompKurinPostSpawn</compClass>
 			</li>
-		</comps>
-	</AlienRace.ThingDef_AlienRace>
+		<li MayRequire="Ludeon.RimWorld.Anomaly" Class="CompProperties_HoldingPlatformTarget">
+        <baseEscapeIntervalMtbDays>120</baseEscapeIntervalMtbDays>
+        <getsColdContainmentBonus>true</getsColdContainmentBonus>
+      </li><li MayRequire="Ludeon.RimWorld.Anomaly" Class="CompProperties_Studiable">
+        <frequencyTicks>120000</frequencyTicks>
+        <minMonolithLevelForStudy>1</minMonolithLevelForStudy>
+        <requiresImprisonment>true</requiresImprisonment>
+      </li></comps>
+	<ingredient><mergeCompatibilityTags><li>HumanMeat</li></mergeCompatibilityTags></ingredient></AlienRace.ThingDef_AlienRace>
 </Defs>

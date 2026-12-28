@@ -5,9 +5,7 @@
 		<label>Kurin_Hair_01</label>
 		<hairGender>Any</hairGender>
 		<texPath>Kurin/Hairs/1/KurinHair</texPath>
-		<category>Kurin</category>
 		<styleTags>
-			<li>HairShort</li>
 			<li>Kurin</li>
 		</styleTags>
 	</HairDef>
@@ -17,9 +15,7 @@
 		<label>Kurin_Hair_02</label>
 		<hairGender>Any</hairGender>
 		<texPath>Kurin/Hairs/2/KurinHair1</texPath>
-		<category>Kurin</category>
 		<styleTags>
-			<li>HairShort</li>
 			<li>Kurin</li>
 		</styleTags>
 	</HairDef>
@@ -29,9 +25,7 @@
 		<label>Kurin_Hair_03</label>
 		<hairGender>Any</hairGender>
 		<texPath>Kurin/Hairs/3/KurinHair2</texPath>
-		<category>Kurin</category>
 		<styleTags>
-			<li>HairLong</li>
 			<li>Kurin</li>
 		</styleTags>
 	</HairDef>
@@ -41,9 +35,7 @@
 		<label>Kurin_Hair_04</label>
 		<hairGender>Any</hairGender>
 		<texPath>Kurin/Hairs/4/KurinHair3</texPath>
-		<category>Kurin</category>
 		<styleTags>
-			<li>HairLong</li>
 			<li>Kurin</li>
 		</styleTags>
 	</HairDef>
@@ -53,9 +45,7 @@
 		<label>Kurin_Hair_05</label>
 		<hairGender>Any</hairGender>
 		<texPath>Kurin/Hairs/5/KurinHair4</texPath>
-		<category>Kurin</category>
 		<styleTags>
-			<li>HairShort</li>
 			<li>Kurin</li>
 		</styleTags>
 	</HairDef>
@@ -65,9 +55,7 @@
 		<label>Kurin_Hair_06</label>
 		<hairGender>Any</hairGender>
 		<texPath>Kurin/Hairs/6/KurinHair5</texPath>
-		<category>Kurin</category>
 		<styleTags>
-			<li>HairShort</li>
 			<li>Kurin</li>
 		</styleTags>
 	</HairDef>
@@ -77,9 +65,7 @@
 		<label>Kurin_Hair_07</label>
 		<hairGender>Any</hairGender>
 		<texPath>Kurin/Hairs/7/KurinHair6</texPath>
-		<category>Kurin</category>
 		<styleTags>
-			<li>HairShort</li>
 			<li>Kurin</li>
 		</styleTags>
 	</HairDef>
@@ -89,9 +75,7 @@
 		<label>Kurin_Hair_08</label>
 		<hairGender>Any</hairGender>
 		<texPath>Kurin/Hairs/8/KurinHair7</texPath>
-		<category>Kurin</category>
 		<styleTags>
-			<li>HairLong</li>
 			<li>Kurin</li>
 		</styleTags>
 	</HairDef>
@@ -101,7 +85,6 @@
 		<label>Kurin_Hair_09</label>
 		<hairGender>Any</hairGender>
 		<texPath>Kurin/Hairs/9/KurinHair8</texPath>
-		<category>Kurin</category>
 		<styleTags>
 			<li>Kurin</li>
 		</styleTags>
@@ -112,7 +95,6 @@
 		<label>Kurin_Hair_10</label>
 		<hairGender>Any</hairGender>
 		<texPath>Kurin/Hairs/10/KurinHair9</texPath>
-		<category>Kurin</category>
 		<styleTags>
 			<li>Kurin</li>
 		</styleTags>
@@ -123,7 +105,6 @@
 		<label>Kurin_Hair_11</label>
 		<hairGender>Any</hairGender>
 		<texPath>Kurin/Hairs/11/KurinHair10</texPath>
-		<category>Kurin</category>
 		<styleTags>
 			<li>Kurin</li>
 		</styleTags>
@@ -134,7 +115,6 @@
 		<label>Kurin_Hair_12</label>
 		<hairGender>Any</hairGender>
 		<texPath>Kurin/Hairs/12A/A</texPath>
-		<category>Kurin</category>
 		<styleTags>
 			<li>Kurin</li>
 		</styleTags>
@@ -145,7 +125,6 @@
 		<label>Kurin_Hair_13</label>
 		<hairGender>Any</hairGender>
 		<texPath>Kurin/Hairs/13A/B</texPath>
-		<category>Kurin</category>
 		<styleTags>
 			<li>Kurin</li>
 		</styleTags>
@@ -156,7 +135,6 @@
 		<label>Kurin_Hair_14</label>
 		<hairGender>Any</hairGender>
 		<texPath>Kurin/Hairs/14A/C</texPath>
-		<category>Kurin</category>
 		<styleTags>
 			<li>Kurin</li>
 		</styleTags>
@@ -167,7 +145,6 @@
 		<label>Kurin_Hair_15</label>
 		<hairGender>Any</hairGender>
 		<texPath>Kurin/Hairs/15A/D</texPath>
-		<category>Kurin</category>
 		<styleTags>
 			<li>Kurin</li>
 		</styleTags>
@@ -178,7 +155,6 @@
 		<label>Kurin_Hair_16</label>
 		<hairGender>Any</hairGender>
 		<texPath>Kurin/Hairs/16A/E</texPath>
-		<category>Kurin</category>
 		<styleTags>
 			<li>Kurin</li>
 		</styleTags>
@@ -189,7 +165,6 @@
 		<label>Kurin_Hair_17</label>
 		<hairGender>Any</hairGender>
 		<texPath>Kurin/Hairs/17A/F</texPath>
-		<category>Kurin</category>
 		<styleTags>
 			<li>Kurin</li>
 		</styleTags>

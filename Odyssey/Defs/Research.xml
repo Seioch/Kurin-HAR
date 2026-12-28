@@ -11,8 +11,8 @@
 		<li>Kurin_ApparelT1</li>
         <li>OrbitalTech</li>
 	</prerequisites>
-	<researchViewX>1</researchViewX>
-	<researchViewY>2.1</researchViewY>
+	<researchViewX>2.9</researchViewX>
+	<researchViewY>0</researchViewY>
 	<tab>Kurin_ResearchTab</tab>
 </ResearchProjectDef>
 
