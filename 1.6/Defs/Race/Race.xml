@@ -200,10 +200,10 @@
 					<headTypes Inherit="false">
     					<li>Kurin_Head</li>
     					<!-- <li>Kurin_Head_pointy</li> -->
-    					<!--<li MayRequire="Ludeon.RimWorld.Anomaly">Ghoul_Normal</li>
+    					<li MayRequire="Ludeon.RimWorld.Anomaly">Ghoul_Normal</li>
     					<li MayRequire="Ludeon.RimWorld.Anomaly">Ghoul_Heavy</li>
     					<li MayRequire="Ludeon.RimWorld.Anomaly">Ghoul_Narrow</li>
-    					<li MayRequire="Ludeon.RimWorld.Biotech,Ludeon.RimWorld.Anomaly">Ghoul_Wide</li>-->
+    					<li MayRequire="Ludeon.RimWorld.Biotech,Ludeon.RimWorld.Anomaly">Ghoul_Wide</li>
 					</headTypes>
 					<headOffset>(0 ,-0.07)</headOffset>
 					<headOffsetDirectional>
